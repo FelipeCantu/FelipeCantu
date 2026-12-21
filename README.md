@@ -5,7 +5,7 @@
 **Full-stack developer · Next.js, TypeScript & Python · I build things for music, 3D and commerce**
 
 [![Website](https://img.shields.io/badge/felipecantujr.com-000?style=flat-square&logo=googlechrome&logoColor=white)](https://felipecantujr.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-cantu-jr/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-cantu-jr-308bab457/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCJy4SiZqgRlsWpYQyLpfnrg)
 [![X](https://img.shields.io/badge/X-000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/imbigtbleed)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/son_of_robot_/)
@@ -18,13 +18,13 @@ I'm a full-stack developer with a computer-tech background. I like shipping comp
 - Building **[DiZC](https://github.com/FelipeCantu/GhostAudio)**, a hi-fi music library for people who own their collection
 - **Open to full-time roles** — full-stack or frontend-leaning
 - Taking freelance web projects on [Fiverr](https://www.fiverr.com/felipecantu)
-- Best way to reach me: [LinkedIn](https://www.linkedin.com/in/felipe-cantu-jr/)
+- Best way to reach me: [LinkedIn](https://www.linkedin.com/in/felipe-cantu-jr-308bab457/)
 
 ---
 
 ## Featured projects
 
-### [DiZC](https://github.com/FelipeCantu/GhostAudio) — hi-fi music library · [web player](https://dizc.vercel.app) · [Windows download](https://github.com/FelipeCantu/GhostAudio/releases)
+### [DiZC](https://github.com/FelipeCantu/GhostAudio) — hi-fi music library · [web player](https://ghost-audio.vercel.app) · [Windows download](https://github.com/FelipeCantu/GhostAudio/releases)
 One-click CD ripping with automatic MusicBrainz metadata, FLAC/ALAC/WAV import, cloud streaming from Cloudflare R2, smart playlists, and a mobile PWA — one account across desktop, web and phone.
 `Electron` `Next.js 16` `React 19` `TypeScript` `Django REST` `MongoDB` `Cloudflare R2` `ffmpeg`
 
