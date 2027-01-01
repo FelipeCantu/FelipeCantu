@@ -41,7 +41,7 @@ Scroll-driven 3D site for a progressive post-hardcore band — the whole page is
 `Next.js` `Three.js`
 
 ### [Give Back Jojo](https://github.com/FelipeCantu/bg-jojo) — nonprofit website · [live](https://givebackjojo.org)
-Client site for a mental health awareness and suicide prevention nonprofit: crisis resources, articles, events and a tribute gallery, all managed in Sanity.
+Client site for a mental health awareness and suicide prevention nonprofit: crisis resources, articles, events and a tribute gallery, with articles and events managed in Sanity.
 `React` `Sanity` `Styled Components` `Framer Motion`
 
 ### [felipecantujr.com](https://github.com/FelipeCantu/FelipePortfolio) — my site and client portal · [live](https://felipecantujr.com)
